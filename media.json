@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T17:23:09.705147600+00:00",
+  "updated_at": "2026-12-02T17:35:18.560526700+00:00",
   "versions": {
     "0.3 Alpha": {
       "cover": "media/0-3-alpha/42c02706.webp",
@@ -17,6 +17,10 @@
     "0.5.2 Beta": {
       "cover": "media/0-5-2-beta/11b9b19a.webp",
       "banner": "media/0-5-2-beta/876a8a2e.webp"
+    },
+    "Call of Pripyat 1.6.02 (OpenXRay)": {
+      "cover": "media/call-of-pripyat-1-6-02-openxray/7b2981d7.webp",
+      "banner": "media/call-of-pripyat-1-6-02-openxray/4adfed25.webp"
     },
     "Global War Dev": {
       "cover": "media/global-war-dev/0a920bc3.webp",
