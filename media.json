@@ -1,7 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T15:00:04.526830500+00:00",
+  "updated_at": "2026-12-02T16:27:24.886376500+00:00",
   "versions": {
+    "0.4 Alpha": {
+      "cover": "media/0-4-alpha/46cd1232.webp",
+      "banner": "media/0-4-alpha/94324a10.webp"
+    },
     "Global War Dev": {
       "cover": "media/global-war-dev/0a920bc3.webp",
       "banner": "media/global-war-dev/526d5b65.webp",
