@@ -1,7 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T16:27:24.886376500+00:00",
+  "updated_at": "2026-12-02T16:27:54.152161700+00:00",
   "versions": {
+    "0.3 Alpha": {
+      "cover": "media/0-3-alpha/42c02706.webp",
+      "banner": "media/0-3-alpha/8787c1a0.webp"
+    },
     "0.4 Alpha": {
       "cover": "media/0-4-alpha/46cd1232.webp",
       "banner": "media/0-4-alpha/94324a10.webp"
