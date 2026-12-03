@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T17:35:18.560526700+00:00",
+  "updated_at": "2026-12-03T16:42:52.274826300+00:00",
   "versions": {
     "0.3 Alpha": {
       "cover": "media/0-3-alpha/42c02706.webp",
@@ -30,7 +30,26 @@
         "media/global-war-dev/5b634e61.webp",
         "media/global-war-dev/040465dd.webp",
         "media/global-war-dev/09affa8b.webp",
-        "media/global-war-dev/36a4d2b9.webp"
+        "media/global-war-dev/36a4d2b9.webp",
+        "media/global-war-dev/29dfed2e.webp",
+        "media/global-war-dev/9f09a60c.webp",
+        "media/global-war-dev/8c2757a6.webp",
+        "media/global-war-dev/d099e19d.webp",
+        "media/global-war-dev/9bd578bc.webp",
+        "media/global-war-dev/372ae358.webp",
+        "media/global-war-dev/72895e88.webp",
+        "media/global-war-dev/051a3a67.webp",
+        "media/global-war-dev/e00ddb54.webp",
+        "media/global-war-dev/fb4fa783.webp",
+        "media/global-war-dev/3a015b8a.webp",
+        "media/global-war-dev/ecf8793a.webp",
+        "media/global-war-dev/48d16615.webp",
+        "media/global-war-dev/14ea74da.webp",
+        "media/global-war-dev/efb38902.webp",
+        "media/global-war-dev/187b8652.webp",
+        "media/global-war-dev/24d0ca77.webp",
+        "media/global-war-dev/c8c4a8ff.webp",
+        "media/global-war-dev/379ec065.webp"
       ],
       "description": {
         "en": "# STALKER: Global War\n\n**STALKER: Global War** is a modification that lets you create and experience your very own faction war in the Zone of Exclusion.\n\n## A World Built for War\n\n- **New OpenXRay 64-bit engine** — a modern technological foundation for the project.\n- **Reworked locations** — updated and redesigned environments throughout the Zone.\n- **New weapon pack** — a vast arsenal featuring a huge variety of firearms.\n- **Unique equipment** — exclusive armor suits and faction-specific gear sets for every faction.\n\n## The Great War for the Zone\n\nFactions fight for resources, territories, camps, strategic points, lairs, and bases. Each faction has its own leader, objectives, characteristics, and combat style.\n\nThere are no safe routes here: every crossroads, every pipe, and every ravine can become a new frontline.\n\n## Your War — Your Rules\n\nShape the global conflict exactly the way you want:\n\n- Remove unwanted elements and change the rules of war.\n- Create and edit your own factions using the built-in editor.\n- Completely customize your fighters' weapons and equipment.\n- Configure faction tactics and behavioral patterns.\n- Choose different scenarios for what happens after a faction leader is killed.\n- Or create your own **Battle Royale**, with no alliances, no neutrality, and no ceasefires — just total war between everyone!\n\n## From Rookie to Legend of the Zone\n\nYou are in control of your squads, your faction's development, and its path to dominance.\n\nStart with ordinary rookies just beginning their journey in the ranks of their faction, and turn them into true legends of the Zone.\n\nLead your faction through an endless meat grinder of battles. Capture territories, eliminate your enemies, and expand your influence.\n\n**Your goal is to dominate all others. Your reward is complete control of the Zone.**\n\n*The Zone belongs to no one anymore. But someone must become its master.*",
