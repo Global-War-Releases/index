@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T12:11:20.032424300+00:00",
+  "generated_at": "2026-12-31T13:20:37.556111+00:00",
   "launcher": {
     "version": "1.0.2",
     "assets": [
@@ -1940,7 +1940,13 @@
       "total_files_count": 84383,
       "total_size": 30386539682,
       "compressed_size": 18819095249,
-      "published_at": "2026-08-10T18:54:03Z"
+      "published_at": "2026-08-10T18:54:03Z",
+      "first_party_addons": [
+        "gw_eoc",
+        "gw_npc",
+        "gw_release",
+        "gwd_intro_disabled"
+      ]
     },
     {
       "name": "Call of Pripyat 1.6.02 (OpenXRay)",
