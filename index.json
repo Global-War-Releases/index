@@ -1,53 +1,53 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T13:20:37.556111+00:00",
+  "generated_at": "2026-12-31T16:39:10Z",
   "launcher": {
-    "version": "1.0.2",
+    "version": "1.0.6",
     "assets": [
       {
-        "name": "Launcher",
-        "platform": "linux",
-        "size": 62742880,
-        "url": "https://github.com/ChugunovRoman/launcher-gw/releases/download/1.0.2/Launcher",
-        "sha256": null
-      },
-      {
-        "name": "Launcher-arm64",
-        "platform": "macos",
-        "size": 59815120,
-        "url": "https://github.com/ChugunovRoman/launcher-gw/releases/download/1.0.2/Launcher-arm64",
-        "sha256": null
+        "name": "Launcher.exe",
+        "platform": "windows",
+        "size": 48612864,
+        "sha256": "281747405490d022700d85fe297fe0572dc4953a5c6a086ffa470f34764621cb",
+        "url": "https://github.com/ChugunovRoman/launcher-gw/releases/download/1.0.6/Launcher.exe"
       },
       {
         "name": "Launcher-arm64.exe",
-        "platform": "macos",
-        "size": 41809408,
-        "url": "https://github.com/ChugunovRoman/launcher-gw/releases/download/1.0.2/Launcher-arm64.exe",
-        "sha256": null
+        "platform": "windows",
+        "size": 41739776,
+        "sha256": "2464c117b15613fde60497859b931ecd7e18b773f38a0bb34788a8017735b241",
+        "url": "https://github.com/ChugunovRoman/launcher-gw/releases/download/1.0.6/Launcher-arm64.exe"
+      },
+      {
+        "name": "Launcher",
+        "platform": "linux",
+        "size": 62915640,
+        "sha256": "c96f0a57f2e681ef4fd80c187a84edfc2d226ef05ec6d39a7140ea2f3bf36a53",
+        "url": "https://github.com/ChugunovRoman/launcher-gw/releases/download/1.0.6/Launcher"
+      },
+      {
+        "name": "Launcher-arm64",
+        "platform": "linux",
+        "size": 60105912,
+        "sha256": "d415a2f6bbfa2c9bc8914f127826148ee9c48504b82fce52ba22d4db953716a8",
+        "url": "https://github.com/ChugunovRoman/launcher-gw/releases/download/1.0.6/Launcher-arm64"
       },
       {
         "name": "Launcher-macos-arm64",
         "platform": "macos",
-        "size": 49487680,
-        "url": "https://github.com/ChugunovRoman/launcher-gw/releases/download/1.0.2/Launcher-macos-arm64",
-        "sha256": null
+        "size": 49428624,
+        "sha256": "188fc66db09bd87d0ab4e90bfe16b7ac7f0141ec113127610d5616134764c1d7",
+        "url": "https://github.com/ChugunovRoman/launcher-gw/releases/download/1.0.6/Launcher-macos-arm64"
       },
       {
         "name": "Launcher-macos-x86_64",
         "platform": "macos",
-        "size": 50155392,
-        "url": "https://github.com/ChugunovRoman/launcher-gw/releases/download/1.0.2/Launcher-macos-x86_64",
-        "sha256": null
-      },
-      {
-        "name": "Launcher.exe",
-        "platform": "windows",
-        "size": 48657408,
-        "url": "https://github.com/ChugunovRoman/launcher-gw/releases/download/1.0.2/Launcher.exe",
-        "sha256": null
+        "size": 50378808,
+        "sha256": "bbfb436584c9833c98c38877d09c642514da00295e1a2f6edaae72a06c4afc3d",
+        "url": "https://github.com/ChugunovRoman/launcher-gw/releases/download/1.0.6/Launcher-macos-x86_64"
       }
     ],
-    "bg_etag": "\"d6ca47668929931caf42052fe37029ad18f6bec626f42f0e6b4ade6e19f2f1b5\""
+    "bg_etag": "\"5d608d862f6004f70701f1639477db9de31a8c2867bd143f74d23b5d430aad6a\""
   },
   "presets": [
     {
